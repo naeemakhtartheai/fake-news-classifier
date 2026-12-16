@@ -16,7 +16,7 @@ flowchart LR
 |---|---|
 | `backend/app.py` | Flask API: vectorizes text and returns the label |
 | `backend/model/` | Saved TF-IDF vectorizer and Logistic Regression model |
-| `frontend/src/App.js` | Text input and result display |
+| `frontendd/src/App.js` | Text input and result display |
 
 ## Setup
 
@@ -31,7 +31,7 @@ python app.py                                      # http://127.0.0.1:5000
 ```
 
 ```bash
-cd fake-news-classifier/frontend
+cd fake-news-classifier/frontendd
 npm install
 npm start                                          # http://localhost:3000
 ```
