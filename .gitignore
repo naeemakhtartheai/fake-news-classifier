@@ -27,3 +27,6 @@ __pycache__/
 *.pyc
 venv/
 .env
+
+# Vercel root build output
+/build/
