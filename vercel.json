@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "installCommand": "cd frontendd && npm ci",
-  "buildCommand": "cd frontendd && npm run build",
-  "outputDirectory": "frontendd/build"
+  "installCommand": "if [ -d frontendd ]; then cd frontendd; fi && npm ci",
+  "buildCommand": "if [ -d frontendd ]; then cd frontendd && npm run build && rm -rf ../build && cp -r build ../build; else npm run build; fi",
+  "outputDirectory": "build"
 }
